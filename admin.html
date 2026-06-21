@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin · Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span> Portfolio Admin</div>
+    <a class="btn ghost" href="index.html" style="margin-left:auto">View Site</a>
+    <button class="btn" id="logoutBtn" style="display:none">Log out</button>
+  </header>
+
+  <!-- Login -->
+  <section id="login" class="login">
+    <div class="card">
+      <h2>Admin Login</h2>
+      <p class="muted">Enter your admin password (set as ADMIN_TOKEN on the server).</p>
+      <input type="password" id="token" placeholder="Admin password" />
+      <button class="btn primary" id="loginBtn">Log in</button>
+      <p id="loginErr" class="err"></p>
+    </div>
+  </section>
+
+  <!-- Dashboard -->
+  <main id="dash" class="admin-dash" style="display:none">
+    <!-- Projects -->
+    <section class="card">
+      <h2>Projects</h2>
+      <form id="projForm" class="form">
+        <input type="hidden" id="projId" />
+        <div class="grid2">
+          <label>Title<input id="projTitle" required /></label>
+          <label>GitHub / link<input id="projLink" placeholder="https://github.com/..." /></label>
+        </div>
+        <label>Description<textarea id="projDesc" rows="2"></textarea></label>
+        <div class="grid2">
+          <label>Tags (comma separated)<input id="projTags" placeholder="Python, SQL, Power BI" /></label>
+          <label>Categories<input id="projCats" placeholder="sql, python, bi, ai" /></label>
+        </div>
+        <label>Sort order<input id="projOrder" type="number" value="0" /></label>
+        <div class="row">
+          <button class="btn primary" type="submit" id="projSubmit">Add project</button>
+          <button class="btn ghost" type="button" id="projReset">Clear</button>
+        </div>
+      </form>
+      <div id="projList" class="items"></div>
+    </section>
+
+    <!-- Skills -->
+    <section class="card">
+      <h2>Technical Skills</h2>
+      <form id="skillForm" class="form">
+        <input type="hidden" id="skillId" />
+        <div class="grid2">
+          <label>Group<input id="skillGroup" placeholder="SQL & Databases" required /></label>
+          <label>Sort order<input id="skillOrder" type="number" value="0" /></label>
+        </div>
+        <label>Items (comma separated)<input id="skillItems" placeholder="MySQL, PostgreSQL, ..." /></label>
+        <div class="row">
+          <button class="btn primary" type="submit" id="skillSubmit">Add skill group</button>
+          <button class="btn ghost" type="button" id="skillReset">Clear</button>
+        </div>
+      </form>
+      <div id="skillList" class="items"></div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
