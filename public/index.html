@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush Singh — Data Analyst</title>
+  <meta name="description" content="Ayush Singh — Data Analyst specializing in SQL, Python, and Power BI. Turning raw data into business decisions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span> Ayush Singh
+    </div>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn resume" href="Ayush_Singh_Resume.docx" download>Download Resume</a>
+  </header>
+
+  <main class="dash">
+    <!-- Hero / Overview -->
+    <section id="overview" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Data Analyst &middot; Business Intelligence</p>
+        <h1>Turning raw, messy data into <span>decisions</span>.</h1>
+        <p class="lead">
+          MIS &amp; analytics professional working across SQL, Python, and Power BI.
+          I build automation and dashboards that cut manual work and surface the numbers
+          leaders actually act on.
+        </p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="https://github.com/AyushSingh03" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <!-- KPI cards -->
+      <div class="kpis">
+        <div class="kpi"><div class="kpi-val" data-count="13">0</div><div class="kpi-label">Projects built</div></div>
+        <div class="kpi"><div class="kpi-val" data-count="80" data-suffix="%">0</div><div class="kpi-label">Manual work cut</div></div>
+        <div class="kpi"><div class="kpi-val" data-count="5">0</div><div class="kpi-label">Sales zones automated</div></div>
+        <div class="kpi"><div class="kpi-val" data-count="1" data-suffix="+ yr">0</div><div class="kpi-label">Experience</div></div>
+      </div>
+    </section>
+
+    <!-- Chart panel -->
+    <section class="panel chart-panel">
+      <div class="panel-head">
+        <h2>Sales performance — sample dashboard</h2>
+        <span class="muted">Power BI / Python style reporting</span>
+      </div>
+      <canvas id="trendChart" height="110"></canvas>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="panel">
+      <div class="panel-head">
+        <h2>Featured Projects</h2>
+        <div class="filters" id="filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="sql">SQL</button>
+          <button class="chip" data-filter="python">Python</button>
+          <button class="chip" data-filter="bi">Power BI</button>
+          <button class="chip" data-filter="ai">AI / ML</button>
+        </div>
+      </div>
+      <div class="grid" id="projectGrid"><!-- injected by script.js --></div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="panel">
+      <div class="panel-head"><h2>Technical Skills</h2></div>
+      <div class="skills" id="skillsGrid"><!-- injected by script.js --></div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="panel about">
+      <div class="panel-head"><h2>About</h2></div>
+      <p>
+        I started in MIS — consolidating regional sales data and building reports — and quickly
+        moved toward automation and analytics. My flagship work is an end-to-end Python pipeline that
+        replaced days of manual statement consolidation across 5 zones with a one-hour, ~99.5%-accurate
+        process. I'm now focused full-time on data analytics, pairing strong SQL and Python with
+        Power BI to deliver measurable business impact.
+      </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="panel contact">
+      <div class="panel-head"><h2>Let's connect</h2></div>
+      <div class="contact-grid">
+        <a href="mailto:ayushsingh.py@gmail.com">✉ ayushsingh.py@gmail.com</a>
+        <a href="tel:+916394968716">☎ +91-6394968716</a>
+        <a href="https://www.linkedin.com/in/ayush-singh-928516229" target="_blank" rel="noopener">in LinkedIn</a>
+        <a href="https://github.com/AyushSingh03" target="_blank" rel="noopener">⌥ GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year"></span> Ayush Singh</span>
+    <span>Built with HTML, CSS &amp; JavaScript</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

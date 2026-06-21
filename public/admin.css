@@ -1,0 +1,26 @@
+.login { max-width: 420px; margin: 80px auto; padding: 0 20px; }
+.admin-dash { max-width: 900px; margin: 28px auto; padding: 0 20px; display: grid; gap: 22px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+.card h2 { margin-bottom: 14px; font-size: 18px; }
+.form { display: grid; gap: 12px; margin-bottom: 18px; }
+.form label { display: flex; flex-direction: column; font-size: 13px; color: var(--muted); gap: 5px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+input, textarea {
+  width: 100%; padding: 10px; background: var(--panel-2); border: 1px solid var(--line);
+  border-radius: 9px; color: var(--text); font: inherit;
+}
+.row { display: flex; gap: 10px; }
+.err { color: #f87171; font-size: 13px; min-height: 18px; }
+.items { display: grid; gap: 10px; }
+.item {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+}
+.item .info { flex: 1; }
+.item .info strong { font-size: 14px; }
+.item .info span { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; }
+.item .actions { display: flex; gap: 8px; }
+.mini { padding: 6px 12px; font-size: 13px; border-radius: 8px; cursor: pointer; border: 0; font-weight: 600; }
+.mini.edit { background: var(--accent-2); color: #fff; }
+.mini.del { background: #c0392b; color: #fff; }
+@media (max-width: 620px) { .grid2 { grid-template-columns: 1fr; } }
